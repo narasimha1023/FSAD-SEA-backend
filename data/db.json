@@ -1,0 +1,105 @@
+{
+  "users": [
+    {
+      "id": "admin-001",
+      "name": "Admin User",
+      "email": "admin@sea.com",
+      "password": "$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi",
+      "role": "admin",
+      "mfaSecret": "ENFEMQLREU2UYOKAI5JU2NRPNNWVQJJJ",
+      "mfaEnabled": true
+    },
+    {
+      "id": "student-001",
+      "name": "John Doe",
+      "email": "john@sea.com",
+      "password": "$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi",
+      "role": "student",
+      "mfaSecret": null,
+      "mfaEnabled": false
+    },
+    {
+      "id": "student-002",
+      "name": "Jane Smith",
+      "email": "jane@sea.com",
+      "password": "$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi",
+      "role": "student",
+      "mfaSecret": null,
+      "mfaEnabled": false
+    }
+  ],
+  "activities": [
+    {
+      "id": "act-001",
+      "name": "Chess Club",
+      "category": "Club",
+      "description": "Weekly chess tournaments and training sessions",
+      "schedule": "Every Monday 4:00 PM",
+      "venue": "Room 101",
+      "maxMembers": 20,
+      "members": [
+        "student-001"
+      ]
+    },
+    {
+      "id": "act-002",
+      "name": "Basketball Team",
+      "category": "Sports",
+      "description": "School basketball team practice and matches",
+      "schedule": "Tuesday & Thursday 5:00 PM",
+      "venue": "Sports Hall",
+      "maxMembers": 15,
+      "members": []
+    },
+    {
+      "id": "act-003",
+      "name": "Drama Club",
+      "category": "Club",
+      "description": "Theater arts and performance practice",
+      "schedule": "Wednesday 3:30 PM",
+      "venue": "Auditorium",
+      "maxMembers": 30,
+      "members": []
+    }
+  ],
+  "events": [
+    {
+      "id": "evt-001",
+      "title": "Annual Sports Day",
+      "description": "Inter-school sports competition",
+      "date": "2025-08-15",
+      "time": "09:00 AM",
+      "venue": "Main Ground",
+      "category": "Sports",
+      "maxRegistrations": 100,
+      "registrations": [
+        "student-001"
+      ],
+      "status": "upcoming"
+    },
+    {
+      "id": "evt-002",
+      "title": "Science Fair 2025",
+      "description": "Annual science project exhibition",
+      "date": "2025-09-10",
+      "time": "10:00 AM",
+      "venue": "Science Block",
+      "category": "Academic",
+      "maxRegistrations": 50,
+      "registrations": [],
+      "status": "upcoming"
+    },
+    {
+      "id": "evt-003",
+      "title": "Cultural Night",
+      "description": "Showcase of student talents and cultural performances",
+      "date": "2025-07-25",
+      "time": "06:00 PM",
+      "venue": "Auditorium",
+      "category": "Cultural",
+      "maxRegistrations": 200,
+      "registrations": [],
+      "status": "upcoming"
+    }
+  ]
+}
